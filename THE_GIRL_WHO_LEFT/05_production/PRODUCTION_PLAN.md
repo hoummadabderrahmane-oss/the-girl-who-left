@@ -7,6 +7,7 @@
 | `shot_breakdown.csv` | One row per shot. Shot ID, scene, act, story day, clock, location, framing, lens, movement, depth of field, duration, who is on screen, wardrobe codes, what happens, the generation prompt, dialogue IDs and the exact lines, ambience, effects, music, sound note, continuity flags. |
 | `shot_breakdown.md` | The same shot list written to be read: one block per shot, scene by scene. |
 | `continuity_bible.md` | Cast, the six new unnamed parts, wardrobe codes, sixteen locations with fixed geography and light, twenty props with their condition over time, screen direction rules, and what may not drift. |
+| `generation_schedule.md` | The shooting order for the short: which beats are moving footage, which are stills, the model and takes for each, and the evening-by-evening plan across the fortnight on free capacity. |
 | `production_tracker.csv` | Every shot as a tracking row: model class, model assignment, status, character continuity check, location continuity check, dialogue status, audio status, edit status, QC status. |
 | `production_tracker.json` | The same tracker as JSON, for a script or a database. |
 

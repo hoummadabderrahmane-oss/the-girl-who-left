@@ -36,6 +36,7 @@ The count is calculated from the screenplay, not assumed. Every dialogue line is
 - `THE_GIRL_WHO_LEFT/05_production/production_tracker.csv`: every shot as a tracking row, from not started through finalised, with character continuity, location continuity, dialogue, audio, edit and QC fields.
 - `THE_GIRL_WHO_LEFT/05_production/production_tracker.json`: the same tracker as JSON.
 - `THE_GIRL_WHO_LEFT/05_production/failure_register.md`: the failure register. Every physical beat gets one honest attempt, the result is recorded, and only the beats the generator actually fails receive an alternative treatment.
+- `THE_GIRL_WHO_LEFT/05_production/generation_schedule.md`: the shooting order for the short: which beats are generated as moving footage and which are carried as stills, the model and takes for each, and the evening-by-evening plan across the fortnight on free capacity only.
 - `THE_GIRL_WHO_LEFT/05_production/PRODUCTION_PLAN.md`: how the shot count was derived, the average shot length and why, the arithmetic on generations, the 65-scene table, and the eight places where the screenplay resists being cut into shots.
 
 No footage has been generated. Nothing in this package has been through a paid generation service.

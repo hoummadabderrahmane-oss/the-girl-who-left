@@ -1,0 +1,11 @@
+{
+  "dialogue_wpm": {"SERA": 135, "ADA": 128, "ORIN": 130, "LIN": 125,
+                   "ILA": 140, "TESS": 150, "DEFAULT": 132},
+  "action_wpm": 200,
+  "dialogue_block_beat_seconds": 0.6,
+  "pause_mark_seconds": 0.8,
+  "parenthetical_seconds": 1.0,
+  "parenthetical_beat_seconds": 1.5,
+  "transition_seconds": 0.5,
+  "scene_transition_seconds": 1.0
+}

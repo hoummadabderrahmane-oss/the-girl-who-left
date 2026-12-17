@@ -1,0 +1,29 @@
+character_id,reference_id,usage,view,path,width,height,sha256
+CHAR-SERA,REF-SERA-SHEET,cast anchor or identity check,sheet,03_character_bible/references/sera/sheet.jpg,1536,1024,2769693da65c54c07bb0d8a8d5bc9b31087fd408f8a90246973092d9c9e25da6
+CHAR-SERA,REF-SERA-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/sera/face_front.jpg,506,1024,7903a79d143566e7b64f683ab23fff75035464f62d95d412e1f238ede4ad819d
+CHAR-SERA,REF-SERA-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/sera/face_three_quarter.jpg,501,1024,77c0502b841ccef5f91e993dafa81d6f310c32e365fee46ad3828ea8739218e7
+CHAR-SERA,REF-SERA-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/sera/body_front.jpg,505,1024,615f080cfd6e8e77067f4711f567cf0d47cc5471fab04f10556d9548c62a2f55
+CHAR-ADA,REF-ADA-SHEET,cast anchor or identity check,sheet,03_character_bible/references/ada/sheet.jpg,1536,1024,141d213d8c3a32082c310149e62aec31a698a3f15bc9b38e2cb4802c81fe594c
+CHAR-ADA,REF-ADA-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/ada/face_front.jpg,506,1024,d60aa1810e447e781f3082035c50ab73df0c2dab73896fccf54633bca8ccabed
+CHAR-ADA,REF-ADA-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/ada/face_three_quarter.jpg,500,1024,a769cf331d4daf590287e7b337697a729221a7d5f255789c2f1236e2ae66af07
+CHAR-ADA,REF-ADA-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/ada/body_front.jpg,506,1024,94486995720463d9aaf567e516fb07aff0158af36a0da4bc7293aef68d2af9c6
+CHAR-ORIN,REF-ORIN-SHEET,cast anchor or identity check,sheet,03_character_bible/references/orin/sheet.jpg,1536,1024,9c26df5a8de1d1b54c86436281ab8537ff14c39f759c29114640b08fcd26da67
+CHAR-ORIN,REF-ORIN-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/orin/face_front.jpg,509,1024,76de5f9213fd0005621b7808f4d62c668937d2cb1e18859bea4280980de9c564
+CHAR-ORIN,REF-ORIN-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/orin/face_three_quarter.jpg,508,1024,f857dcef5955ba92a3c2b04a042591b28f299bc638073ffaef23e19073bb48d9
+CHAR-ORIN,REF-ORIN-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/orin/body_front.jpg,495,1024,5bcb247161f258629012bd8f3076f8a6e7affb0195cff99701b8e9ad7419cad1
+CHAR-LIN,REF-LIN-SHEET,cast anchor or identity check,sheet,03_character_bible/references/lin/sheet.jpg,1536,1024,74c4b0522279fe529440c24545b8a39708b1a94ed454e46d91dde5250d587f28
+CHAR-LIN,REF-LIN-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/lin/face_front.jpg,507,1024,950e7268614bc4edfabfae3149d273783ed297fbeab2c8ce5cff598066189166
+CHAR-LIN,REF-LIN-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/lin/face_three_quarter.jpg,499,1024,b4a082461ab35719d23757d981e706066745468bc0e5c06087e1dc201711a44a
+CHAR-LIN,REF-LIN-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/lin/body_front.jpg,506,1024,f7fb30e424deffa2e93ed8961e2f8afd268972cf0bcbc71b47ad62eb58f4791a
+CHAR-ILA,REF-ILA-SHEET,cast anchor or identity check,sheet,03_character_bible/references/ila/sheet.jpg,1536,1024,396c3ff17a6468f5f3ef564c82a4e3b791df2731e34f0f3e071a780ab50aa2d4
+CHAR-ILA,REF-ILA-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/ila/face_front.jpg,510,1024,97ed9a51affd345697d8ca264cde2166f58e85a51964d6f89bded4173ca0bb81
+CHAR-ILA,REF-ILA-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/ila/face_three_quarter.jpg,498,1024,cb3c095b1d923f966d8ce420b6da0d8075b7d61203e0b275970b533b4cfba5e1
+CHAR-ILA,REF-ILA-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/ila/body_front.jpg,504,1024,5e6e5265d74469980e14d55c1f4a645f1116b2d22d608adea2b4e607d1805357
+CHAR-TESS,REF-TESS-SHEET,cast anchor or identity check,sheet,03_character_bible/references/tess/sheet.jpg,1536,1024,8dae0f9d83557ca7f829afa3df05c28b589ab47772c2f8aab9402e9fbe41cb44
+CHAR-TESS,REF-TESS-FACE-FRONT,cast anchor or identity check,face_front,03_character_bible/references/tess/face_front.jpg,542,1024,4d317830f422a4f7a67f4fe9938ce17986a4080007c5b58ec93be3c3c044b7e8
+CHAR-TESS,REF-TESS-FACE-THREE-QUARTER,cast anchor or identity check,face_three_quarter,03_character_bible/references/tess/face_three_quarter.jpg,534,1024,860863c156213d89a1effc7eed5c095ec80a04edeef4eaf8183fedb3729bf629
+CHAR-TESS,REF-TESS-BODY-FRONT,cast anchor or identity check,body_front,03_character_bible/references/tess/body_front.jpg,436,1024,52772b158d5b3f92786ab2e36697acb68dd6e7f41a4780df2aade1b6d63d94ee
+CHAR-MAE,REF-MAE-SHEET,archive only; never add to scene or shot prompts,sheet,03_character_bible/references/mae/sheet.jpg,1536,1024,918ed7da30e0e2d466dd9735bb8d72581e8b14b46acf794c572537a0b962bc1e
+CHAR-MAE,REF-MAE-FACE-FRONT,archive only; never add to scene or shot prompts,face_front,03_character_bible/references/mae/face_front.jpg,534,1024,1f2a40b93242e089a274fd9969619a279fb452ddd68af1dbf1772d26bdbf18cc
+CHAR-MAE,REF-MAE-FACE-THREE-QUARTER,archive only; never add to scene or shot prompts,face_three_quarter,03_character_bible/references/mae/face_three_quarter.jpg,488,1024,f0755ad17834146ed2cd7bc21b4a7acca27cf16738de6032bd1fafed49ca51ea
+CHAR-MAE,REF-MAE-BODY-FRONT,archive only; never add to scene or shot prompts,body_front,03_character_bible/references/mae/body_front.jpg,490,1024,e7597b6c8711dc358d317a67a407d3a44d87afb212c972bfabba4eb209f74675

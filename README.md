@@ -1,0 +1,42 @@
+# THE GIRL WHO LEFT
+
+A feature film package: the approved story spine, the theme and tone guardrails, the character bible with reference stills, and the finished screenplay with its scene index and its script-derived runtime.
+
+The screenplay is original work by Abderrahmane Hoummad. All story, place and cast identities in it are fictional. No earlier project concept or personal recording is used.
+
+Everything is in [`THE_GIRL_WHO_LEFT/`](THE_GIRL_WHO_LEFT/). Start with its README.
+
+## What is in the package
+
+- `THE_GIRL_WHO_LEFT/01_logline_synopsis/`: the approved story spine, with its PDF and Markdown source.
+- `THE_GIRL_WHO_LEFT/02_theme_tone/`: viewpoint, silence, props and the unresolved ending.
+- `THE_GIRL_WHO_LEFT/03_character_bible/`: seven named characters, each with a fixed fictional identity, wardrobe codes, voice notes and four reference stills. Mae is archive-only and never a scene or generation reference.
+- `THE_GIRL_WHO_LEFT/04_screenplay/`: the screenplay in PDF and editable Fountain, the scene index, the scene-to-act list, the dialogue protocol, and two subfolders: `timing/` for the runtime document, the per-scene output and the tool that produces it, and `baseline/` for the approved source the original scenes can be checked against.
+
+## The screenplay
+
+65 scenes. 50 are the approved original scenes, unchanged in ID, heading, order and dialogue. 15 are approved insertions. 64 pages including the title page.
+
+## The runtime
+
+Script-derived picture runtime **102:28**, excluding end credits. Act 1 30:51, Act 2 47:18, Act 3 24:19.
+
+This is a calculation from the script, not a table read and not a cut. A table read or a cut replaces the figure rather than being averaged with it. The method, the rates and their sources are written out in `THE_GIRL_WHO_LEFT/04_screenplay/timing/THE_GIRL_WHO_LEFT_timing_method.pdf`.
+
+## Running the timing tool
+
+From `THE_GIRL_WHO_LEFT/04_screenplay/timing/`:
+
+    python3 timing_read.py \
+      --fountain ../THE_GIRL_WHO_LEFT_feature.fountain \
+      --rates timing_rates.json \
+      --acts ../scene_acts.csv \
+      --out timing_output.csv
+
+It needs Python 3 and nothing else. Every rate lives in `timing_rates.json`, so the calculation can be inspected and changed. The same source and the same rates always give the same numbers.
+
+## Checking that the original scenes are unchanged
+
+Split `THE_GIRL_WHO_LEFT/04_screenplay/THE_GIRL_WHO_LEFT_feature.fountain` and `THE_GIRL_WHO_LEFT/04_screenplay/baseline/THE_GIRL_WHO_LEFT_approved_baseline.fountain` on their scene markers (`#S001#` and so on) and compare the 50 scenes. They are identical.
+
+`THE_GIRL_WHO_LEFT/PACKAGE_STATUS.md` records which documents still carry pre-expansion figures on purpose, and what is missing from the set.

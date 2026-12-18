@@ -117,8 +117,8 @@ Each appears once, speaks, and is gone. They must not be reused as background in
 
 | Code | Character | Scenes | Notes |
 |---|---|---|---|
-| WARD-SERA-NACRE | Sera | S001–S045, and the ferry cabin S046 | Jacket stays on her across the ferry. Boots matte black, no jewellery, no watch. |
-| WARD-SERA-PRESS | Sera | S048, S049, S050 | Jacket off, work apron on, forearms bare. A small dry ink line on the right thumb **only** where the script says it (S049). |
+| WARD-SERA-NACRE | Sera | S001 to S047, the ferry cabin S046 and the post slot S050 | Jacket stays on her across the ferry. Boots matte black, no jewellery, no watch. |
+| WARD-SERA-PRESS | Sera | S048, S049 | Jacket off, work apron on, forearms bare. A small dry ink line on the right thumb **only** where the script says it (S049). |
 | WARD-ADA-COUNTER | Ada | S001–S045 | Same cardigan throughout: deep olive, open. Silver at both temples, never hidden by a hat or a hood. |
 | WARD-ORIN-DECK | Orin | S002, S008, S022, S026, S029, S041, S044, S045 | Tan rain shell, collar down, no cap, no badges, no rank markings. |
 | WARD-LIN-HOUSE | Lin | S016, N016A, S017 | Burgundy knit vest, grey overshirt, grey trousers. The screw goes from the stair tread to the dish by the door to her apron pocket. |

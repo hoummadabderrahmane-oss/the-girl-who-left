@@ -25,7 +25,7 @@ Seven named characters, six unnamed speaking parts. Each entry carries the ident
 - **Reference stills:** `references/sera/ (sheet, face_front, face_three_quarter, body_front)`.
 - **Voice and performance:** Chest-light mezzo, dry clear consonants, 125-145 wpm. Underplays handovers and farewells. No trembling, no glamour light.
 - **Wardrobe `WARD-SERA-NACRE`:** open slate-blue canvas work jacket over charcoal crewneck, dark straight trousers, matte black lace-up boots.
-- **Wardrobe `WARD-SERA-PRESS`:** slate-blue jacket off, charcoal crewneck, plain undyed work apron, dark straight trousers, matte black boots, no jewellery.
+- **Wardrobe `WARD-SERA-PRESS`:** slate-blue jacket off, charcoal crewneck, dark straight trousers, matte black boots, no jewellery. The plain undyed work apron is worn on the press floor in S048, and in S049 it is hung on a nail in the room above the press and not worn.
 
 ### CHAR-ADA, Ada Venn, 54
 
@@ -118,7 +118,7 @@ Each appears once, speaks, and is gone. They must not be reused as background in
 | Code | Character | Scenes | Notes |
 |---|---|---|---|
 | WARD-SERA-NACRE | Sera | S001 to S047, the ferry cabin S046 and the post slot S050 | Jacket stays on her across the ferry. Boots matte black, no jewellery, no watch. |
-| WARD-SERA-PRESS | Sera | S048, S049 | Jacket off, work apron on, forearms bare. A small dry ink line on the right thumb **only** where the script says it (S049). |
+| WARD-SERA-PRESS | Sera | S048, S049 | Jacket off, charcoal crewneck, forearms bare. The work apron is **worn** in S048 and **hung on a nail, not worn**, in S049. A small dry ink line on the right thumb **only** where the script says it (S049). |
 | WARD-ADA-COUNTER | Ada | S001–S045 | Same cardigan throughout: deep olive, open. Silver at both temples, never hidden by a hat or a hood. |
 | WARD-ORIN-DECK | Orin | S002, S008, S022, S026, S029, S041, S044, S045 | Tan rain shell, collar down, no cap, no badges, no rank markings. |
 | WARD-LIN-HOUSE | Lin | S016, N016A, S017 | Burgundy knit vest, grey overshirt, grey trousers. The screw goes from the stair tread to the dish by the door to her apron pocket. |

@@ -1,514 +1,547 @@
 # THE GIRL WHO LEFT, generation schedule
 
-What to generate, in what order, on which free model, on which evening. This is the shooting order for the short that this capacity can actually finish, not for the 1,051-shot feature. It sits beside `continuity_bible.md`, which outranks it, and `failure_register.md`, which records what the tools do when they are asked for something they cannot do.
+> **Revision 2, 18 December 2026.** The capacity changed after a terms check on every route, so this revision re-plans the shoot against Flow only. What changed:
+>
+> - **Dreamina is out of the film.** Free exports carry a visible AI watermark, removing it is prohibited by its terms, and the terms served to his account are private, non-commercial use. Its 120 daily credits are real but unusable here.
+> - **Seedance2AI is out of the film.** Free output is personal non-commercial with no rights grant. It stays a private test bench, and it was 480p regardless.
+> - **Google Flow is the only cleared route**, and it also makes images for nothing, so all 61 stills move to Flow.
+> - **The fortnight's video budget falls from 98 generations to 70**, because Dreamina's clips were the slack. The shoot is therefore **21 evenings: 20 of shooting and 1 held as reserve**, not 14.
+> - **No scene, line, prop state or continuity rule changed.** The cut is the same 96 shots at 9:55. What changed is the number of evenings, and the reason is set out in section 2.
 
-Written 17 December 2026, against capacity measured on his own accounts that day. Nothing in this document has been generated yet, and no paid credit is assumed anywhere in it.
+What to generate, in what order, on which evening, from which plate. It sits beside `continuity_bible.md`, which outranks it, and `failure_register.md`, which records what the tools do when they are asked for something they cannot do.
 
 ## 1. The capacity this schedule spends
 
-Every figure below was read off a live account or a real generation, not a pricing page. The one exception is marked.
+| Route | What it makes | Free allowance | In the film? |
+|---|---|---|---|
+| Google Flow, video | 4, 6 or 8 seconds at 720p, 10 credits a generation | 50 credits a day, refreshed at 20:20 Africa/Casablanca, so 5 generations an evening | **Yes.** The only source of footage |
+| Google Flow, images | Nano Banana 2.1 and 2 Lite, 0 credits; Nano Banana 3 up to 20 a day; up to 200 upscales to 2K | up to 400 images a day combined on 2.1 and 2 Lite | **Yes.** All 61 stills |
+| Seedance2AI | 5 seconds at 480p | 1 a day | **No.** Private test bench only |
+| Dreamina | 5 seconds at 720p, watermarked on free export | 120 credits a day | **No** |
 
-| Route | Free allowance | What it makes | Card? | How it was confirmed |
-|---|---|---|---|---|
-| Google Flow, his account | 50 credits a day, refreshed daily at 20:20 Africa/Casablanca | 10 credits per generation at 4, 6 or 8 seconds, 720p. 5 generations a day. No upscale, no extend on free. Frames-to-video and reference-to-video both work without a subscription; ingredients only at 8 seconds on Lite. | No | Screenshot of the credit bar on his own account |
-| Dreamina | 120 credits a day, refreshed daily | Seedance 2.0 Mini, 5 seconds, 720p, 60 credits a clip, so 2 clips a day. Images are 6 credits each at 1.5K, four per generation, so 20 images a day. | No | Live dashboard, reconciled to the credit against Dreamina's own daily-credit statement |
-| Seedance2AI | 1 clip a day | 5 seconds, 480p | No | Proven by an actual generation in the S001 pilot, 0 credits spent |
-| Stills: Krea, Bing, Gemini, ChatGPT | Krea 100 units a day, Bing 15 fast then up to 200 prompts a day, Gemini and ChatGPT free | Images | No | Published free tiers; stills are not the constraint |
+**Why the last two are out.** Dreamina's free download carries the Dreamina mark and an AI-generated mark, removing either is prohibited, and its terms for this account are private non-commercial use. Seedance2AI grants no rights in free output. Krea's free plan has no commercial licence and Bing leaves a corner mark on every still, so neither is planned on. Flow's terms permit the footage in a published film with no commercial or field-of-use restriction, the visible watermark toggle is permitted here, and the only condition is not claiming the work is wholly human-made. That condition is met by the credit line in section 12.
 
-**One correction to the capacity as it was reported.** Dreamina's 120 credits a day buy 2 clips **or** 20 images, not both. The audit's line, 2 clips a day plus 20 stills a day, counts the same 120 credits twice. This schedule therefore spends Dreamina's credits on video and gets every still from Krea, Bing, Gemini and ChatGPT. Dreamina images are used on a day when its clips are not needed, and no day in this schedule needs that.
+**The working day.** Flow's credits land at 20:20 his time, so a Flow day runs 20:20 to the next 20:20, and non-subscribers may be locked out roughly 15:00 to 18:00. The evening after 20:20 is the reliable window: generations are spent in the evening, reviewed the next morning, and the review decides the retakes that evening.
 
-**The working day.** Flow's credits land at 20:20 his time, so a Flow day runs from 20:20 to the next 20:20. Non-subscribers may be locked out roughly 15:00 to 18:00, which leaves the evening after 20:20 as the reliable window. The evening is when generations are spent; the next morning is when they are reviewed, and the review decides the retakes that evening.
+**The budget.** 5 generations an evening. Twenty shooting evenings plus one held in reserve is **105 generations**, against **97 planned**, which leaves **8 held**. There is no second video model to fall back on, so the held generations are the only slack in the shoot.
 
-**The ceiling.** 5 Flow plus 2 Dreamina is 7 video generations an evening, and 98 across fourteen evenings. This schedule uses 70 Flow and 18 Dreamina, 88 in total, plus one 480p test each evening that costs nothing.
+## 2. What the shoot is, and the three ways to fit it
 
-## 2. What the fortnight actually shoots
+96 shots, 9:55.4, cut from 17 of the 65 scenes. **35 moving shots** generated on Flow and **61 stills** generated free on Flow and pushed, cut or carried by sound. That is 64 per cent stills, close to the two thirds the film was planned around.
 
-The feature is 1,051 shots. The breakdown marks 878 of them as needing an 8 second generation and 173 as needing 5 seconds. At its own planning ratio of two to three takes, that is 2,100 to 3,150 generations. At 88 video generations a fortnight, the feature as written is 24 to 36 fortnights of daily generation, which is six to nine months, before a single frame is cut.
+The feature is not in this plan. At the breakdown's own two to three takes, its 1,051 shots are 2,100 to 3,150 generations, which at 5 a day is 420 to 630 days of generation. The short is what a zero budget can finish, and the feature stays a longer project.
 
-So the fortnight shoots the short. 96 shots, 9:55.4, 35 of them generated as moving footage and 61 carried as stills with a push, a cut or a sound. The cut is built from the breakdown by keeping whole scenes and, inside each scene, the shots that carry its information. It drops scenes, and therefore their lines; inside a scene that it keeps, not one line is altered, added or reordered.
+The video budget is now the whole budget, so the number of evenings is an output rather than a choice of convenience. Three ways to fit the 35 moving beats into it:
 
-| Act | Scenes kept | Shots | Moving | Stills | Seconds |
+| | Evenings | Generations | Moving beats | Takes per beat | What it costs |
 |---|---|---|---|---|---|
-| 1 | S001, S003, S007, S008 | 29 | 10 | 19 | 175.4 |
-| 2 | S014, S016, S021, S032, S035 | 26 | 9 | 17 | 170.5 |
-| 3 | S037, S042, S044, S045, S046, S047, S049, S050 | 41 | 16 | 25 | 249.5 |
-| all | 17 scenes | 96 | 35 | 61 | 595.4 |
+| **A, film intact** | **21** (20 shooting + 1 reserve) | **105** | **35** | **2.8** | **Seven evenings more than the fortnight. Nothing leaves the cut.** |
+| B, four beats become stills | 18 | 90 | 31 | 2.9 | S001-SH03, S042-SH03, S046-SH06 and S049-SH10 become held frames, and 1 generation is held instead of 8 |
+| C, hold the fortnight | 14 | 70 | 27 | 2.6 | Eight of the film's small actions become stills, and every beat's margin falls as well |
 
-### What the cut costs, stated plainly
+**The recommendation is A, and the reason is the register rather than taste.** Section 6 of the failure register says a beat is attempted once, as written, before any treatment is applied. Turning a beat into a still before it has been attempted is a treatment applied in advance. B and C would do exactly that to beats the register has not yet tested, which is the one thing the production discipline forbids.
 
-- **The six unnamed speaking parts do not appear.** The rider, the port clerk, the man at the shelter, the delivery boy, the woman in the rain hood and the deckhand all live in the N scenes, and the N scenes are not in the short. Nothing has to be cast, and no new identity has to be locked. That is the largest single saving in the cut.
-- **Tess is seen once, at the press door.** Her voice in S003 is heard, not seen. Bracken Quay Press itself is never on screen: the press is heard through the floor of the room above it, which is how S049 is written anyway.
-- **Ila appears once**, claiming her grandfather's tin. The earlier return of the wrong tin is dropped, so the claim lands without its setup; the line about the two tins, one green off a shelf and one green where it was handled, carries the difference on its own.
-- **S007's recognition is two shots, not the twelve to fifteen second take the production plan says it wants.** That compromise was already in the breakdown, and this schedule keeps it rather than pretending an 8 second ceiling is not there.
-- **The room still empties in its fixed order.** Every scene in the cut keeps its own place in that order, so no shot shows a carton that a later scene has already removed.
+What A costs is calendar, and nothing else: seven more evenings than the fortnight, at about two hours each. The cut, the runtime, the scene order and every continuity rule stay as they are. Nothing the audience sees is lost. B and C each save evenings by making the film quieter in the places the treatment cares most about, which is a permanent cost paid to save a temporary one.
 
-This cut is his to approve or change. If a scene he wants is missing, it goes in and something comes out; the arithmetic that matters is the 35 moving shots, not the scene list.
+If he would rather have the fortnight, C is available and this document is one edit away from it: the eight beats named in section 11 become stills, and the take budget drops with them.
 
 ## 3. Which beats move and which are stills
 
 **The rule.** A shot is generated as moving footage when its information is an action: a hand doing something irreversible to an object, a body moving through frame, a face delivering a line that turns the scene, water or cloth or wind as the subject. A shot is a still when its information is a state: a room, a notice, a tag, a tide level, a prop in position, a door ajar, a face at rest.
 
-Two limits keep the stills from turning the film into a slideshow:
+Three limits keep the stills from turning the film into a slideshow:
 
 1. **A held line is allowed, one line per still, and never two line-carrying stills in a row.** Eleven of the 61 stills carry a line. They are the ones to watch in the edit: if the film starts to read as a radio play, those eleven are where it happens.
 2. **Every still is a locked-off frame with a slow push, or a cut, or a sound that carries the event.** No still is used where the audience has to see a cause produce an effect. That is what the failure register is for.
-3. **No more than three stills in a row, with one exception.** S044 runs four (the key on its hook, Ada's fingers going back, the stitch between Sera's fingers, the rail) and is carried by the cart, the door and the bell. If it reads dead in the edit, S044-SH11 is the first candidate to become a moving shot, paid for by one of the three shots in the cut order in section 11.
-
-The split is 61 stills to 35 moving shots, 64 per cent stills. That is the shape the capacity forces, and it is close to the two thirds stills the film was planned around.
+3. **No more than three stills in a row, with one exception.** S044 runs four (the key on its hook, Ada's fingers going back, the stitch between Sera's fingers, the rail) and is carried by the cart, the door and the bell. If it reads dead in the edit, S044-SH11 is the first candidate to become a moving shot, paid for out of the held generations.
 
 ## 4. The shot list, scene by scene
 
-Every shot in the short. `M` is generated as moving footage, `S` is carried as a still. Flow 8s and Dreamina 5s are the two video models; the takes column is the number of generations budgeted for that beat, not a wish.
+Every shot in the short. `M` is generated as moving footage on Flow at 8 seconds, `S` is a still from Flow images. The takes column is the number of generations budgeted for that beat, weighted by risk rather than spread evenly.
 
 
 ### S001, The lost-property room (counter room), story day 1, morning
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S001-SH01 | wide shot, 24mm | 4.5 | S |  |  | The room, and a white mark on the boards the width of a suitcase. |
-| S001-SH02 | medium shot, 40mm | 4.2 | S |  |  | Sera on the floor in the open work jacket. |
-| S001-SH03 | insert, 100mm macro | 5.4 | M | Dreamina 5s | 2 | The strip drawn through the blunt blade, a ruled line down it. |
-| S001-SH06 | detail shot, 75mm | 6.0 | S |  |  | The notice turned over: WEDNESDAY-FRIDAY. FINAL CLAIMS. FRIDAY CLOSE 17:00. |
-| S001-SH07 | detail shot, 75mm | 4.5 | S |  |  | The window, and the tide still below the lower stone stair. |
-| S001-SH08 | medium close-up, 65mm | 6.7 | S |  |  | ADA: Did you leave a box out for the things that need a home? |
-| S001-SH09 | medium wide two-shot, 32mm | 5.9 | M | Flow 8s | 2 | SERA: Three. Ada goes round the counter the other way. |
+| S001-SH01 | wide shot, 24mm | 4.5 | S | Flow image |  | The room, and a white mark on the boards the width of a suitcase. |
+| S001-SH02 | medium shot, 40mm | 4.2 | S | Flow image |  | Sera on the floor in the open work jacket. |
+| S001-SH03 | insert, 100mm macro | 5.4 | M | Flow 8s | 2 | The strip drawn through the blunt blade, a ruled line down it. |
+| S001-SH06 | detail shot, 75mm | 6.0 | S | Flow image |  | The notice turned over: WEDNESDAY-FRIDAY. FINAL CLAIMS. FRIDAY CLOSE 17:00. |
+| S001-SH07 | detail shot, 75mm | 4.5 | S | Flow image |  | The window, and the tide still below the lower stone stair. |
+| S001-SH08 | medium close-up, 65mm | 6.7 | S | Flow image |  | ADA: Did you leave a box out for the things that need a home? |
+| S001-SH09 | medium wide two-shot, 32mm | 5.9 | M | Flow 8s | 3 | SERA: Three. Ada goes round the counter the other way. |
 | S001-SH10 | medium shot, 40mm | 7.5 | M | Flow 8s | 4 | The carton catches on a nail. Sera presses the side free. Register beat. |
 | S001-SH18 | medium close-up, 65mm | 7.2 | M | Flow 8s | 3 | ADA: This one for things people said they would come for. |
-| S001-SH21 | medium wide two-shot, 32mm | 5.3 | S |  |  | ADA: Not here. They take the keys at five on Friday. |
+| S001-SH21 | medium wide two-shot, 32mm | 5.3 | S | Flow image |  | ADA: Not here. They take the keys at five on Friday. |
 
 ### S003, The Venn kitchen, story day 1, morning
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S003-SH01 | wide shot, 24mm | 5.7 | S |  |  | The kitchen, the printed offer open beside a blank blue ticket. |
-| S003-SH02 | detail shot, 75mm | 6.6 | S |  |  | The offer: a weekly wage, a room, first reporting 05:30 Saturday. |
-| S003-SH03 | medium shot, 40mm | 7.8 | M | Flow 8s | 2 | The call made with her back to Ada, Ada cutting bread. |
-| S003-SH05 | medium close-up, 65mm | 7.2 | M | Flow 8s | 2 | SERA: The Friday ticket is paid. I am calling the number on the letter. |
-| S003-SH22 | medium shot, 40mm | 5.1 | S |  |  | The offer folded to the width of the ticket, both into an inside pocket. |
-| S003-SH23 | close-up, 85mm | 3.3 | S |  |  | Ada sees where she put them and does not ask to read them. |
+| S003-SH01 | wide shot, 24mm | 5.7 | S | Flow image |  | The kitchen, the printed offer open beside a blank blue ticket. |
+| S003-SH02 | detail shot, 75mm | 6.6 | S | Flow image |  | The offer: a weekly wage, a room, first reporting 05:30 Saturday. |
+| S003-SH03 | medium shot, 40mm | 7.8 | M | Flow 8s | 3 | The call made with her back to Ada, Ada cutting bread. |
+| S003-SH05 | medium close-up, 65mm | 7.2 | M | Flow 8s | 3 | SERA: The Friday ticket is paid. I am calling the number on the letter. |
+| S003-SH22 | medium shot, 40mm | 5.1 | S | Flow image |  | The offer folded to the width of the ticket, both into an inside pocket. |
+| S003-SH23 | close-up, 85mm | 3.3 | S | Flow image |  | Ada sees where she put them and does not ask to read them. |
 
 ### S007, The back store, story day 1, midday
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S007-SH01 | wide shot, 24mm | 6.4 | S |  |  | The back store, bars of daylight, the crate drawn down. |
-| S007-SH02 | detail shot, 75mm | 3.6 | S |  |  | A small dark olive suitcase on the floor behind the crate. |
-| S007-SH04 | detail shot, 75mm | 6.1 | S |  |  | Three red stitches in the handle seam, the third longer than the other two. |
+| S007-SH01 | wide shot, 24mm | 6.4 | S | Flow image |  | The back store, bars of daylight, the crate drawn down. |
+| S007-SH02 | detail shot, 75mm | 3.6 | S | Flow image |  | A small dark olive suitcase on the floor behind the crate. |
+| S007-SH04 | detail shot, 75mm | 6.1 | S | Flow image |  | Three red stitches in the handle seam, the third longer than the other two. |
 | S007-SH05 | medium shot, 40mm | 7.0 | M | Flow 8s | 3 | The longest stitch touched first, then the two, then the other hand. |
-| S007-SH07 | medium shot, 40mm | 7.9 | S |  |  | Two pencil figures on a curled tag, a clean slip slid under it. |
-| S007-SH13 | medium shot, 40mm | 5.8 | M | Dreamina 5s | 3 | The right latch lifts, the left latch stops, the first closed again. |
-| S007-SH14 | detail shot, 75mm | 6.7 | S |  |  | The two clicks sound different. A drawer turns through the wall. |
-| S007-SH16 | close-up, 85mm | 6.4 | S |  |  | She moves on. The case is exactly where she left it. |
+| S007-SH07 | medium shot, 40mm | 7.9 | S | Flow image |  | Two pencil figures on a curled tag, a clean slip slid under it. |
+| S007-SH13 | medium shot, 40mm | 5.8 | M | Flow 8s | 4 | The right latch lifts, the left latch stops, the first closed again. |
+| S007-SH14 | detail shot, 75mm | 6.7 | S | Flow image |  | The two clicks sound different. A drawer turns through the wall. |
+| S007-SH16 | close-up, 85mm | 6.4 | S | Flow image |  | She moves on. The case is exactly where she left it. |
 
 ### S008, Nacre ferry pier, story day 1, early afternoon
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S008-SH01 | wide shot, 24mm | 5.9 | S |  |  | Orin on the bench, cleaning salt from the fare-box hinges. |
+| S008-SH01 | wide shot, 24mm | 5.9 | S | Flow image |  | Orin on the bench, cleaning salt from the fare-box hinges. |
 | S008-SH02 | medium shot, 40mm | 7.1 | M | Flow 8s | 2 | The tag held still on the scrap instead of handed over. |
-| S008-SH03 | medium close-up, 65mm | 7.4 | S |  |  | SERA: Two and six. It was behind the crate with the broken hinges. |
+| S008-SH03 | medium close-up, 65mm | 7.4 | S | Flow image |  | SERA: Two and six. It was behind the crate with the broken hinges. |
 | S008-SH14 | medium close-up, 65mm | 6.5 | M | Flow 8s | 3 | ORIN: The girl who left? Mae Venn? She used to carry one like that. |
-| S008-SH17 | medium wide two-shot, 32mm | 5.7 | S |  |  | SERA: She had a name before she left. |
+| S008-SH17 | medium wide two-shot, 32mm | 5.7 | S | Flow image |  | SERA: She had a name before she left. |
 
 ### S014, The lost-property room (counter room), story day 2, morning
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S014-SH01 | wide shot, 24mm | 6.6 | S |  |  | Day two. White light on the front latch, amber light on the second. |
-| S014-SH11 | medium shot, 40mm | 6.6 | M | Dreamina 5s | 2 | The lid opened, each on her own side. A rectangle compressed in paper. |
+| S014-SH01 | wide shot, 24mm | 6.6 | S | Flow image |  | Day two. White light on the front latch, amber light on the second. |
+| S014-SH11 | medium shot, 40mm | 6.6 | M | Flow 8s | 2 | The lid opened, each on her own side. A rectangle compressed in paper. |
 | S014-SH13 | medium shot, 40mm | 7.8 | M | Flow 8s | 3 | A hand into the lining sleeve. |
 | S014-SH14 | medium shot, 40mm | 6.3 | M | Flow 8s | 3 | The receipt unfolded over the tray with deliberate patience. |
-| S014-SH15 | detail shot, 75mm | 5.1 | S |  |  | The occupant written as M. Venn. A room at Sandstairs House. |
+| S014-SH15 | detail shot, 75mm | 5.1 | S | Flow image |  | The occupant written as M. Venn. A room at Sandstairs House. |
 | S014-SH16 | medium close-up, 65mm | 6.9 | M | Flow 8s | 3 | SERA: Sandstairs. I walked up there yesterday and did not know which door. |
-| S014-SH18 | medium close-up, 65mm | 6.3 | S |  |  | ADA: Bring a wrap. It is inland but the hill gets the weather first. |
+| S014-SH18 | medium close-up, 65mm | 6.3 | S | Flow image |  | ADA: Bring a wrap. It is inland but the hill gets the weather first. |
 
 ### S016, Sandstairs House, vestibule, story day 2, morning
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S016-SH01 | wide shot, 24mm | 3.3 | S |  |  | Lin opens the inner door to a plain stone vestibule. |
+| S016-SH01 | wide shot, 24mm | 3.3 | S | Flow image |  | Lin opens the inner door to a plain stone vestibule. |
 | S016-SH05 | medium close-up, 65mm | 6.8 | M | Flow 8s | 3 | SERA: I am looking for someone who used to have a room here. Mae Venn. |
-| S016-SH10 | medium close-up, 65mm | 7.7 | M | Flow 8s | 2 | LIN: She had the small room at the top, yes. That was a long time ago. |
-| S016-SH22 | medium close-up, 65mm | 7.5 | S |  |  | LIN: Not then. |
-| S016-SH23 | close-up, 85mm | 4.0 | S |  |  | Sera stays a moment, because it is the first thing she can accept. |
+| S016-SH10 | medium close-up, 65mm | 7.7 | M | Flow 8s | 3 | LIN: She had the small room at the top, yes. That was a long time ago. |
+| S016-SH22 | medium close-up, 65mm | 7.5 | S | Flow image |  | LIN: Not then. |
+| S016-SH23 | close-up, 85mm | 4.0 | S | Flow image |  | Sera stays a moment, because it is the first thing she can accept. |
 
 ### S021, The back store, story day 2, midday
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S021-SH05 | medium shot, 40mm | 7.9 | M | Flow 8s | 2 | The lamp at the rack. A low flat tin found by touch in the dark corner. |
-| S021-SH06 | medium shot, 40mm | 7.0 | S |  |  | Turned over: the shallow dent under the hinge. |
-| S021-SH07 | medium close-up, 65mm | 7.4 | S |  |  | SERA: The other one was green off a shelf. This one is green where it got handled. |
-| S021-SH13 | detail shot, 75mm | 7.3 | S |  |  | The lamp dips. The colour on the tin goes green, grey, green. |
+| S021-SH05 | medium shot, 40mm | 7.9 | M | Flow 8s | 3 | The lamp at the rack. A low flat tin found by touch in the dark corner. |
+| S021-SH06 | medium shot, 40mm | 7.0 | S | Flow image |  | Turned over: the shallow dent under the hinge. |
+| S021-SH07 | medium close-up, 65mm | 7.4 | S | Flow image |  | SERA: The other one was green off a shelf. This one is green where it got handled. |
+| S021-SH13 | detail shot, 75mm | 7.3 | S | Flow image |  | The lamp dips. The colour on the tin goes green, grey, green. |
 
 ### S032, The lost-property room (counter room), story day 3, late morning
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S032-SH01 | wide shot, 24mm | 7.6 | S |  |  | Ila comes in. The dented tin waits on a clean towel. |
-| S032-SH03 | medium close-up, 65mm | 8.0 | M | Flow 8s | 2 | SERA: Would you show me how he keeps the cards? |
-| S032-SH06 | medium close-up, 65mm | 8.0 | S |  |  | ILA: He pushes that one back with his thumb. It comes out by itself. |
-| S032-SH13 | medium shot, 40mm | 6.7 | S |  |  | The lifted tape end folded back on itself so it opens the next time. |
-| S032-SH19 | medium wide two-shot, 32mm | 5.5 | S |  |  | The name placed in the box Ada made for things people said they would come for. |
+| S032-SH01 | wide shot, 24mm | 7.6 | S | Flow image |  | Ila comes in. The dented tin waits on a clean towel. |
+| S032-SH03 | medium close-up, 65mm | 8.0 | M | Flow 8s | 4 | SERA: Would you show me how he keeps the cards? |
+| S032-SH06 | medium close-up, 65mm | 8.0 | S | Flow image |  | ILA: He pushes that one back with his thumb. It comes out by itself. |
+| S032-SH13 | medium shot, 40mm | 6.7 | S | Flow image |  | The lifted tape end folded back on itself so it opens the next time. |
+| S032-SH19 | medium wide two-shot, 32mm | 5.5 | S | Flow image |  | The name placed in the box Ada made for things people said they would come for. |
 
 ### S035, The Venn kitchen, story day 3, midday
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S035-SH01 | wide shot, 24mm | 6.0 | S |  |  | Ada in from the step, the address copy on the sill, two cups. |
-| S035-SH05 | medium close-up, 65mm | 6.7 | S |  |  | ADA: There was a note. After she had gone. I did not get it till later. |
-| S035-SH18 | medium close-up, 65mm | 6.8 | S |  |  | SERA: Why did you not tell me later? |
-| S035-SH20 | medium close-up, 65mm | 5.3 | M | Dreamina 5s | 3 | ADA: After that I thought you would ask me why I had waited. |
-| S035-SH23 | close-up, 85mm | 5.4 | S |  |  | The kettle goes cold. One chair needs pushing in. |
+| S035-SH01 | wide shot, 24mm | 6.0 | S | Flow image |  | Ada in from the step, the address copy on the sill, two cups. |
+| S035-SH05 | medium close-up, 65mm | 6.7 | S | Flow image |  | ADA: There was a note. After she had gone. I did not get it till later. |
+| S035-SH18 | medium close-up, 65mm | 6.8 | S | Flow image |  | SERA: Why did you not tell me later? |
+| S035-SH20 | medium close-up, 65mm | 5.3 | M | Flow 8s | 3 | ADA: After that I thought you would ask me why I had waited. |
+| S035-SH23 | close-up, 85mm | 5.4 | S | Flow image |  | The kettle goes cold. One chair needs pushing in. |
 
 ### S037, The Venn kitchen, story day 3, midday
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S037-SH03 | detail shot, 75mm | 4.5 | S |  |  | The note: SANDSTAIRS HOUSE, UPPER REACH. THE BELL MARKED BACK WORKS. MAE. |
+| S037-SH03 | detail shot, 75mm | 4.5 | S | Flow image |  | The note: SANDSTAIRS HOUSE, UPPER REACH. THE BELL MARKED BACK WORKS. MAE. |
 | S037-SH07 | medium close-up, 65mm | 6.3 | M | Flow 8s | 3 | ADA: I wanted you to be able to come home and sit down. |
-| S037-SH10 | medium close-up, 65mm | 6.3 | M | Flow 8s | 2 | SERA: I could have written to her from here. |
-| S037-SH13 | close-up, 85mm | 5.5 | S |  |  | The envelope back in the drawer, this time with nothing put over it. |
+| S037-SH10 | medium close-up, 65mm | 6.3 | M | Flow 8s | 3 | SERA: I could have written to her from here. |
+| S037-SH13 | close-up, 85mm | 5.5 | S | Flow image |  | The envelope back in the drawer, this time with nothing put over it. |
 
 ### S042, The back store, story day 3, afternoon
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S042-SH01 | wide shot, 24mm | 6.9 | S |  |  | The duffel set down and opened. Ada brings the little green case. |
-| S042-SH03 | insert, 100mm macro | 5.1 | M | Dreamina 5s | 2 | The receipt moved a little deeper into the sleeve. |
-| S042-SH09 | medium wide two-shot, 32mm | 5.5 | S |  |  | ADA: The stitch is sound. |
-| S042-SH11 | insert, 100mm macro | 4.2 | S |  |  | The two latches close, the right brisk, the left a little dull. |
-| S042-SH13 | medium shot, 40mm | 6.6 | M | Flow 8s | 3 | The repair tested with the case off the floor, her other hand palm up below it. |
-| S042-SH17 | close-up, 85mm | 6.5 | S |  |  | Set down on the strongest edge, shifted square without dragging. |
+| S042-SH01 | wide shot, 24mm | 6.9 | S | Flow image |  | The duffel set down and opened. Ada brings the little green case. |
+| S042-SH03 | insert, 100mm macro | 5.1 | M | Flow 8s | 2 | The receipt moved a little deeper into the sleeve. |
+| S042-SH09 | medium wide two-shot, 32mm | 5.5 | S | Flow image |  | ADA: The stitch is sound. |
+| S042-SH11 | insert, 100mm macro | 4.2 | S | Flow image |  | The two latches close, the right brisk, the left a little dull. |
+| S042-SH13 | medium shot, 40mm | 6.6 | M | Flow 8s | 4 | The repair tested with the case off the floor, her other hand palm up below it. |
+| S042-SH17 | close-up, 85mm | 6.5 | S | Flow image |  | Set down on the strongest edge, shifted square without dragging. |
 
 ### S044, The service landing (outside the inland door), story day 3, late afternoon
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S044-SH02 | medium shot, 40mm | 5.8 | S |  |  | Orin puts the loose key on a hook by itself. |
-| S044-SH06 | medium shot, 40mm | 6.7 | S |  |  | Ada goes to settle the lid and takes her fingers back. |
-| S044-SH11 | insert, 100mm macro | 4.6 | S |  |  | Her fingers shift until the long red stitch rests between them. |
-| S044-SH15 | medium shot, 40mm | 4.3 | S |  |  | Sera holds the rail until Ada has both hands on the wrapped bell. |
-| S044-SH16 | medium wide two-shot, 32mm | 4.6 | M | Dreamina 5s | 2 | She walks with Ada, not ahead of her, toward the open end of the landing. |
+| S044-SH02 | medium shot, 40mm | 5.8 | S | Flow image |  | Orin puts the loose key on a hook by itself. |
+| S044-SH06 | medium shot, 40mm | 6.7 | S | Flow image |  | Ada goes to settle the lid and takes her fingers back. |
+| S044-SH11 | insert, 100mm macro | 4.6 | S | Flow image |  | Her fingers shift until the long red stitch rests between them. |
+| S044-SH15 | medium shot, 40mm | 4.3 | S | Flow image |  | Sera holds the rail until Ada has both hands on the wrapped bell. |
+| S044-SH16 | medium wide two-shot, 32mm | 4.6 | M | Flow 8s | 2 | She walks with Ada, not ahead of her, toward the open end of the landing. |
 
 ### S045, Nacre ferry pier, story day 3, dusk
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S045-SH01 | wide shot, 24mm | 5.4 | S |  |  | Wind down the estuary. They take the left boards. |
+| S045-SH01 | wide shot, 24mm | 5.4 | S | Flow image |  | Wind down the estuary. They take the left boards. |
 | S045-SH05 | medium shot, 40mm | 7.2 | M | Flow 8s | 3 | The letter and the ticket separated. Orin punches the ticket once. |
-| S045-SH08 | medium shot, 40mm | 5.1 | S |  |  | At the ferry's note a pool under the first step trembles and settles. |
+| S045-SH08 | medium shot, 40mm | 5.1 | S | Flow image |  | At the ferry's note a pool under the first step trembles and settles. |
 | S045-SH14 | medium close-up, 65mm | 7.5 | M | Flow 8s | 3 | ADA: What should I tell people? |
 | S045-SH15 | medium close-up, 65mm | 7.7 | M | Flow 8s | 3 | SERA: That you saw me go. |
-| S045-SH16 | medium shot, 40mm | 7.2 | S |  |  | A hand at the back of Sera's shoulder. She touches Ada's sleeve. |
-| S045-SH17 | medium shot, 40mm | 5.7 | M | Dreamina 5s | 2 | Ada lets go. Sera crosses the first join and keeps going. |
+| S045-SH16 | medium shot, 40mm | 7.2 | S | Flow image |  | A hand at the back of Sera's shoulder. She touches Ada's sleeve. |
+| S045-SH17 | medium shot, 40mm | 5.7 | M | Flow 8s | 2 | Ada lets go. Sera crosses the first join and keeps going. |
 
 ### S046, Ferry passenger cabin, story day 3, dusk
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S046-SH01 | wide shot, 24mm | 6.4 | S |  |  | The cabin window, the backs of two empty seats, the case under the bench. |
-| S046-SH02 | medium shot, 40mm | 7.3 | S |  |  | The punched ticket flat in the folds of the letter. |
+| S046-SH01 | wide shot, 24mm | 6.4 | S | Flow image |  | The cabin window, the backs of two empty seats, the case under the bench. |
+| S046-SH02 | medium shot, 40mm | 7.3 | S | Flow image |  | The punched ticket flat in the folds of the letter. |
 | S046-SH06 | detail shot, 75mm | 7.9 | M | Flow 8s | 2 | Below the window the case has settled. The long red stitch is one line. |
-| S046-SH07 | medium shot, 40mm | 6.4 | S |  |  | She sits beside the case, not in front of it. |
+| S046-SH07 | medium shot, 40mm | 6.4 | S | Flow image |  | She sits beside the case, not in front of it. |
 
 ### S047, Bracken Quay Press, story day 3, night
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S047-SH01 | wide shot, 24mm | 6.4 | S |  |  | An unmarked stone wall, a warm globe, a blue door at the end of the apron. |
+| S047-SH01 | wide shot, 24mm | 6.4 | S | Flow image |  | An unmarked stone wall, a warm globe, a blue door at the end of the apron. |
 | S047-SH02 | medium shot, 40mm | 6.4 | M | Flow 8s | 2 | The little knocker first, then the flat one below it. |
 | S047-SH04 | medium shot, 40mm | 6.1 | M | Flow 8s | 2 | The blue door opens. Tess, braid tucked back, apron, cuffs clear of the wrists. |
-| S047-SH05 | medium close-up, 65mm | 6.0 | M | Flow 8s | 3 | TESS: Your name? SERA: Sera Venn. |
-| S047-SH06 | close-up, 85mm | 7.3 | S |  |  | Sera lifts the case before Tess can reach for it. |
+| S047-SH05 | medium close-up, 65mm | 6.0 | M | Flow 8s | 2 | TESS: Your name? SERA: Sera Venn. |
+| S047-SH06 | close-up, 85mm | 7.3 | S | Flow image |  | Sera lifts the case before Tess can reach for it. |
 
 ### S049, Room above Bracken Quay Press, story weeks later, evening
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S049-SH01 | wide shot, 24mm | 6.9 | S |  |  | Weeks later. The work table, the green case on the low shelf. |
-| S049-SH02 | insert, 100mm macro | 3.9 | S |  |  | The long red stitch still plainly there. The apron on a nail. |
-| S049-SH05 | medium shot, 40mm | 7.2 | S |  |  | The window opened far enough to let the mark show again. Two envelopes. |
-| S049-SH10 | medium shot, 40mm | 6.0 | M | Dreamina 5s | 2 | She begins the letter to Mae. |
+| S049-SH01 | wide shot, 24mm | 6.9 | S | Flow image |  | Weeks later. The work table, the green case on the low shelf. |
+| S049-SH02 | insert, 100mm macro | 3.9 | S | Flow image |  | The long red stitch still plainly there. The apron on a nail. |
+| S049-SH05 | medium shot, 40mm | 7.2 | S | Flow image |  | The window opened far enough to let the mark show again. Two envelopes. |
+| S049-SH10 | medium shot, 40mm | 6.0 | M | Flow 8s | 2 | She begins the letter to Mae. |
 | S049-SH12 | medium shot, 40mm | 7.5 | M | Flow 8s | 3 | The second letter: I GOT THERE. THEY OPEN THE PRESS BEFORE IT GETS LIGHT. |
-| S049-SH13 | detail shot, 75mm | 6.0 | S |  |  | The same return address on the back of both. Mae's care of Lin Pike. |
+| S049-SH13 | detail shot, 75mm | 6.0 | S | Flow image |  | The same return address on the back of both. Mae's care of Lin Pike. |
 
 ### S050, Bracken Quay post slot, story weeks later, evening
 
 | Shot | Framing | Sec | M/S | Model | Takes | What happens |
 |---|---|---|---|---|---|---|
-| S050-SH01 | wide shot, 24mm | 5.9 | S |  |  | Below the post-room window a dull brass slot catches the last light. |
+| S050-SH01 | wide shot, 24mm | 5.9 | S | Flow image |  | Below the post-room window a dull brass slot catches the last light. |
 | S050-SH03 | medium shot, 40mm | 7.1 | M | Flow 8s | 2 | The two letters tapped level, the slot opened, both set back. |
-| S050-SH05 | detail shot, 75mm | 4.0 | S |  |  | Both gone into the slot. The brass flap closes with a shallow click. |
-| S050-SH07 | insert, 100mm macro | 5.6 | S |  |  | Hold on the closed slot. Her hand leaves the edge of frame. FADE OUT. |
+| S050-SH05 | detail shot, 75mm | 4.0 | S | Flow image |  | Both gone into the slot. The brass flap closes with a shallow click. |
+| S050-SH07 | insert, 100mm macro | 5.6 | S | Flow image |  | Hold on the closed slot. Her hand leaves the edge of frame. FADE OUT. |
 
-## 5. The fortnight, evening by evening
+## 5. The shoot, evening by evening
 
-Each evening is one session of about two hours. Flow's 5 generations are the spine of the evening and are spent first; Dreamina's clips fill the gaps where a beat fits in 5 seconds. One 480p Seedance test is made each evening of that evening's riskiest beat, before any Flow credit is spent on it.
+### Evening 0, free, before anything is spent
 
-The order groups each room at one light together, so a room's look holds across the shots generated in the same session. Where an evening straddles two or three scenes it is because the 70 Flow generations divide into fourteen evenings of exactly five, and the straddle joins neighbours in the story rather than scattering a room across the fortnight.
+Six stills, no credits: the counter room with Sera and Ada at the window end, the green case on the crate, the three stitches at 100mm, the pier at day 1, the kitchen at day 1 morning, the press door at night. These settle the prompt language, the palette and the lens set for everything after, and they cost nothing. Every later still and every later plate inherits from them.
 
 ### Evening 1
 
-Counter room, story day 1, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The counter room, day 1, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S001-SH09 | SERA: Three. Ada goes round the counter the other way. | Flow 8s, 720p | 2 |
-| S001-SH10 | The carton catches on a nail. Sera presses the side free. Register beat. | Flow 8s, 720p | 3 |
-| S001-SH03 | The strip drawn through the blunt blade, a ruled line down it. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S001-SH03 | The strip drawn through the blunt blade, a ruled line down it. | 2 |
+| S001-SH09 | SERA: Three. Ada goes round the counter the other way. | 3 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S001-SH01, S001-SH02, S001-SH06.
-
-Register: S001-SH10 opens its row. The pilot's failure was on a 5s 480p model; this is the honest attempt on 8s 720p with reference stills.
+5 of 5 generations. Stills this session: S001-SH01, S001-SH07.
 
 ### Evening 2
 
-Counter room, story day 1, morning, then the Venn kitchen, story day 1, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The counter room, day 1, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S001-SH10 | The carton catches on a nail. Sera presses the side free. Register beat. | Flow 8s, 720p | 1 |
-| S001-SH18 | ADA: This one for things people said they would come for. | Flow 8s, 720p | 3 |
-| S003-SH03 | The call made with her back to Ada, Ada cutting bread. | Flow 8s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S001-SH10 | The carton catches on a nail. Sera presses the side free. Register beat. | 2 |
+| S001-SH18 | ADA: This one for things people said they would come for. | 3 |
 
-Generations: 5 Flow, 0 Dreamina, 1 Seedance 480p test. Stills this session: S001-SH07, S001-SH08, S001-SH21, S003-SH01, S003-SH02.
+5 of 5 generations. Stills this session: S001-SH02, S001-SH08.
 
-Register: S001-SH10 reviewed before the fourth take. If the nail did not happen, stop here and go to the treatment in section 8.
+Register: S001-SH10 opens its row. The pilot failed this beat on a 5 second 480p model; this is the honest attempt as written, on 8 seconds at 720p from a plate, with four generations of its own and a review between the second and the third.
 
 ### Evening 3
 
-Venn kitchen, story day 1, morning, then the back store, story day 1, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The counter room, day 1, morning, then the Venn kitchen, day 1, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S003-SH03 | The call made with her back to Ada, Ada cutting bread. | Flow 8s, 720p | 1 |
-| S003-SH05 | SERA: The Friday ticket is paid. I am calling the number on the letter. | Flow 8s, 720p | 2 |
-| S007-SH05 | The longest stitch touched first, then the two, then the other hand. | Flow 8s, 720p | 2 |
-| S007-SH13 | The right latch lifts, the left latch stops, the first closed again. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S001-SH10 | The carton catches on a nail. Sera presses the side free. Register beat. | 2 |
+| S003-SH03 | The call made with her back to Ada, Ada cutting bread. | 3 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S003-SH22, S003-SH23, S007-SH01, S007-SH02, S007-SH04.
-
-Register: S007-SH05 opens its row: three stitches touched in order, then the other hand. Order is the meaning; a cut inside it breaks the beat.
+5 of 5 generations. Stills this session: S001-SH06, S001-SH21, S003-SH01, S003-SH22.
 
 ### Evening 4
 
-Back store, story day 1, midday, then the pier, story day 1, early afternoon. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
+The Venn kitchen, day 1, morning, then the back store, day 1, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S007-SH05 | The longest stitch touched first, then the two, then the other hand. | Flow 8s, 720p | 1 |
-| S008-SH02 | The tag held still on the scrap instead of handed over. | Flow 8s, 720p | 2 |
-| S008-SH14 | ORIN: The girl who left? Mae Venn? She used to carry one like that. | Flow 8s, 720p | 2 |
-| S007-SH13 | The right latch lifts, the left latch stops, the first closed again. | Dreamina 5s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S003-SH05 | SERA: The Friday ticket is paid. I am calling the number on the letter. | 3 |
+| S007-SH05 | The longest stitch touched first, then the two, then the other hand. | 2 |
 
-Generations: 5 Flow, 1 Dreamina, 1 Seedance 480p test. Stills this session: S007-SH07, S007-SH14, S007-SH16, S008-SH01.
+5 of 5 generations. Stills this session: S003-SH02, S003-SH23, S007-SH01, S007-SH07.
 
-Register: S007-SH13 opens its row: the stop at the left latch. If the model will not stop, the treatment is a still of the hand on the unopened latch plus the click.
+Register: S007-SH05 opens its row: three stitches touched in order, then the other hand. The order is the meaning, and a cut inside it turns a recognition into a montage.
 
 ### Evening 5
 
-Pier, story day 1, early afternoon, then the counter room, story day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
+The back store, day 1, midday, then the pier, day 1, early afternoon. Wardrobe: WARD-SERA-NACRE, WARD-ORIN-DECK.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S008-SH14 | ORIN: The girl who left? Mae Venn? She used to carry one like that. | Flow 8s, 720p | 1 |
-| S014-SH13 | A hand into the lining sleeve. | Flow 8s, 720p | 3 |
-| S014-SH14 | The receipt unfolded over the tray with deliberate patience. | Flow 8s, 720p | 1 |
-| S014-SH11 | The lid opened, each on her own side. A rectangle compressed in paper. | Dreamina 5s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S007-SH05 | The longest stitch touched first, then the two, then the other hand. | 1 |
+| S007-SH13 | The right latch lifts, the left latch stops, the first closed again. | 2 |
+| S008-SH02 | The tag held still on the scrap instead of handed over. | 2 |
 
-Generations: 5 Flow, 1 Dreamina, 1 Seedance 480p test. Stills this session: S008-SH03, S008-SH17, S014-SH01.
+5 of 5 generations. Stills this session: S007-SH02, S007-SH14, S008-SH01, S008-SH17.
 
-Register: S008-SH14 opens its row. The tide is written into the prompt at day 1 level; the pier at day 3 comes in evening 11 at its higher level.
+Register: S007-SH13 opens its row: the stop at the left latch. The model tends to finish an action rather than leave it unfinished, so this is the beat most likely to fail. If it does, the treatment is a still of the hand on the unopened latch with the click under it, and the register records it.
 
 ### Evening 6
 
-Counter room, story day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The back store, day 1, midday, then the pier, day 1, early afternoon. Wardrobe: WARD-SERA-NACRE, WARD-ORIN-DECK.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S014-SH14 | The receipt unfolded over the tray with deliberate patience. | Flow 8s, 720p | 2 |
-| S014-SH16 | SERA: Sandstairs. I walked up there yesterday and did not know which door. | Flow 8s, 720p | 3 |
-| S014-SH11 | The lid opened, each on her own side. A rectangle compressed in paper. | Dreamina 5s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S007-SH13 | The right latch lifts, the left latch stops, the first closed again. | 2 |
+| S008-SH14 | ORIN: The girl who left? Mae Venn? She used to carry one like that. | 3 |
 
-Generations: 5 Flow, 1 Dreamina, 1 Seedance 480p test. Stills this session: S014-SH15, S014-SH18.
+5 of 5 generations. Stills this session: S007-SH04, S007-SH16, S008-SH03.
 
-Register: S014-SH14 opens its row: the receipt unfolded. Its information is read on the still that follows, so the moving shot only has to deliver the unfold.
+Register: S008-SH14 opens its row. The tide is written into the prompt at day 1 level; the pier at day 3 comes in evenings 14 to 17 at its higher dusk level.
 
 ### Evening 7
 
-Sandstairs House vestibule, story day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-LIN-HOUSE.
+The counter room, day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S016-SH05 | SERA: I am looking for someone who used to have a room here. Mae Venn. | Flow 8s, 720p | 3 |
-| S016-SH10 | LIN: She had the small room at the top, yes. That was a long time ago. | Flow 8s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S014-SH11 | The lid opened, each on her own side. A rectangle compressed in paper. | 2 |
+| S014-SH13 | A hand into the lining sleeve. | 3 |
 
-Generations: 5 Flow, 0 Dreamina, 1 Seedance 480p test. Stills this session: S016-SH01, S016-SH22, S016-SH23.
-
-Register: Lin's first session. The screw in the dish is in frame in every one of these; it is the reason Sera does not show the receipt until it is put down.
+5 of 5 generations. Stills this session: S014-SH01.
 
 ### Evening 8
 
-Back store, story day 2, midday, then the counter room and the Venn kitchen, story day 3, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ILA-CLAIM.
+The counter room, day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S021-SH05 | The lamp at the rack. A low flat tin found by touch in the dark corner. | Flow 8s, 720p | 2 |
-| S032-SH03 | SERA: Would you show me how he keeps the cards? | Flow 8s, 720p | 2 |
-| S037-SH07 | ADA: I wanted you to be able to come home and sit down. | Flow 8s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S014-SH14 | The receipt unfolded over the tray with deliberate patience. | 3 |
+| S014-SH16 | SERA: Sandstairs. I walked up there yesterday and did not know which door. | 2 |
 
-Generations: 5 Flow, 0 Dreamina, 1 Seedance 480p test. Stills this session: S021-SH06, S021-SH07, S021-SH13, S032-SH01, S032-SH06.
+5 of 5 generations. Stills this session: S014-SH15.
 
-Register: Three rooms in one evening. Generate in the order listed and open one reference set at a time. S021-SH05 opens its row: the tin found by touch, which no lamp light can cheat.
+Register: S014-SH14 opens its row: the receipt unfolded. Its information is read on the still that follows, so the moving shot only has to deliver the unfold.
 
 ### Evening 9
 
-Venn kitchen, story day 3, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The counter room, day 2, morning, then the Sandstairs vestibule, day 2, morning. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-LIN-HOUSE.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S037-SH07 | ADA: I wanted you to be able to come home and sit down. | Flow 8s, 720p | 2 |
-| S037-SH10 | SERA: I could have written to her from here. | Flow 8s, 720p | 2 |
-| S042-SH13 | The repair tested with the case off the floor, her other hand palm up below it. | Flow 8s, 720p | 1 |
-| S035-SH20 | ADA: After that I thought you would ask me why I had waited. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S014-SH16 | SERA: Sandstairs. I walked up there yesterday and did not know which door. | 1 |
+| S016-SH05 | SERA: I am looking for someone who used to have a room here. Mae Venn. | 3 |
+| S016-SH10 | LIN: She had the small room at the top, yes. That was a long time ago. | 1 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S032-SH13, S032-SH19, S035-SH01, S035-SH05, S037-SH03.
-
-Register: The confession. S035-SH20 opens its row: Ada's line with both hands flat on the table. The kettle and the chair are in frame; nothing is added to them.
+5 of 5 generations. Stills this session: S014-SH18, S016-SH01, S016-SH23.
 
 ### Evening 10
 
-Venn kitchen, then the back store, story day 3, afternoon, then the pier, story day 3, dusk. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
+The Sandstairs vestibule, day 2, morning, then the back store, day 2, midday. Wardrobe: WARD-SERA-NACRE, WARD-LIN-HOUSE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S042-SH13 | The repair tested with the case off the floor, her other hand palm up below it. | Flow 8s, 720p | 2 |
-| S045-SH05 | The letter and the ticket separated. Orin punches the ticket once. | Flow 8s, 720p | 3 |
-| S035-SH20 | ADA: After that I thought you would ask me why I had waited. | Dreamina 5s, 720p | 1 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S016-SH10 | LIN: She had the small room at the top, yes. That was a long time ago. | 2 |
+| S021-SH05 | The lamp at the rack. A low flat tin found by touch in the dark corner. | 3 |
 
-Generations: 5 Flow, 1 Dreamina, 1 Seedance 480p test. Stills this session: S035-SH18, S035-SH23, S037-SH13, S042-SH01, S042-SH09.
+5 of 5 generations. Stills this session: S016-SH22, S021-SH06, S021-SH07, S021-SH13.
 
-Register: S042-SH13 opens its row: the repair tested with the case off the floor. This is the film's proof of the mended handle and it has to be seen, not described.
+Register: S021-SH05 opens its row: the tin found by touch, which no lamp light can cheat.
 
 ### Evening 11
 
-Pier, story day 3, dusk. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
+The counter room, day 3, late morning, then the Venn kitchen, day 3, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ILA-CLAIM.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S045-SH14 | ADA: What should I tell people? | Flow 8s, 720p | 3 |
-| S045-SH15 | SERA: That you saw me go. | Flow 8s, 720p | 2 |
-| S042-SH03 | The receipt moved a little deeper into the sleeve. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S032-SH03 | SERA: Would you show me how he keeps the cards? | 2 |
+| S035-SH20 | ADA: After that I thought you would ask me why I had waited. | 3 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S042-SH11, S042-SH17, S044-SH02, S044-SH06.
+5 of 5 generations. Stills this session: S032-SH01, S032-SH13, S035-SH01, S035-SH05, S035-SH18, S035-SH23.
 
-Register: The tide is at its day 3 dusk level in every prompt this evening. The two lines are the film's last exchange and get three takes each.
+Register: S032-SH03 opens its row: the tape lifted and the cards seen in a slope. Two hands on one object at small scale is the class of beat the pilot proved the tool struggles with, so this one carries four generations.
+
+Register: S035-SH20 opens its row: Ada's line with both hands flat on the table. The kettle and the chair are in frame and nothing is added to them.
 
 ### Evening 12
 
-Pier at dusk, then the ferry cabin, then the press door, story day 3, night. Wardrobe: WARD-SERA-NACRE, WARD-TESS-PRESS.
+The counter room, day 3, late morning, then the Venn kitchen, day 3, midday. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ILA-CLAIM.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S045-SH15 | SERA: That you saw me go. | Flow 8s, 720p | 1 |
-| S046-SH06 | Below the window the case has settled. The long red stitch is one line. | Flow 8s, 720p | 2 |
-| S047-SH02 | The little knocker first, then the flat one below it. | Flow 8s, 720p | 2 |
-| S044-SH16 | She walks with Ada, not ahead of her, toward the open end of the landing. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S032-SH03 | SERA: Would you show me how he keeps the cards? | 2 |
+| S037-SH07 | ADA: I wanted you to be able to come home and sit down. | 3 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S044-SH11, S044-SH15, S045-SH01, S045-SH08, S046-SH01.
-
-Register: One continuous light progression, dusk into night. S046-SH06 opens its row: the case settled under the window with the stitch as one line.
+5 of 5 generations. Stills this session: S032-SH06, S032-SH19, S037-SH03.
 
 ### Evening 13
 
-Press door, story day 3, night. Wardrobe: WARD-SERA-NACRE, WARD-TESS-PRESS.
+The Venn kitchen, day 3, midday, then the back store, day 3, afternoon. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S047-SH04 | The blue door opens. Tess, braid tucked back, apron, cuffs clear of the wrists. | Flow 8s, 720p | 2 |
-| S047-SH05 | TESS: Your name? SERA: Sera Venn. | Flow 8s, 720p | 3 |
-| S045-SH17 | Ada lets go. Sera crosses the first join and keeps going. | Dreamina 5s, 720p | 2 |
+| Shot | Beat | Generations |
+|---|---|---|
+| S037-SH10 | SERA: I could have written to her from here. | 3 |
+| S042-SH03 | The receipt moved a little deeper into the sleeve. | 2 |
 
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S045-SH16, S046-SH02, S046-SH07, S047-SH01.
-
-Register: Tess's only appearance. Her reference stills are the ones already in the character bible; nothing about her is invented here.
+5 of 5 generations. Stills this session: S037-SH13, S042-SH01, S042-SH17.
 
 ### Evening 14
 
-Room above the press, weeks later, evening, then the post slot. Wardrobe: WARD-SERA-PRESS.
+The back store, day 3, afternoon, then the service landing, day 3, late afternoon, then the pier, day 3, dusk. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
 
-| Shot | Beat | Model | Generations |
-|---|---|---|---|
-| S049-SH12 | The second letter: I GOT THERE. THEY OPEN THE PRESS BEFORE IT GETS LIGHT. | Flow 8s, 720p | 3 |
-| S050-SH03 | The two letters tapped level, the slot opened, both set back. | Flow 8s, 720p | 2 |
-| S049-SH10 | She begins the letter to Mae. | Dreamina 5s, 720p | 2 |
-
-Generations: 5 Flow, 2 Dreamina, 1 Seedance 480p test. Stills this session: S047-SH06, S049-SH01, S049-SH02, S049-SH05, S049-SH13, S050-SH01, S050-SH05, S050-SH07.
-
-Register: The last session. Nothing here may be generated in the same session as evening 13: the room has to look lived in and the jacket is off.
-
-### What the fortnight totals
-
-| | Flow 8s | Dreamina 5s | Seedance 480p | Stills |
-|---|---|---|---|---|
-| Used | 70 | 18 | 14 | 61 |
-| Available in 14 evenings | 70 | 28 | 14 | not rationed |
-| Left | 0 | 10 | 0 | |
-
-Flow is spent to the credit: 70 of 70. That is the honest risk in this schedule. The only slack in the fortnight is 10 Dreamina clips, and a Dreamina clip can only rescue a Flow beat whose action fits in 5 seconds. Section 11 says what comes out first if an evening is lost.
-
-## 6. Where an 8 second Flow generation is worth more than two 5 second clips
-
-A locked-off frame cannot hide a join. The production plan already found this: stitching two generations inside one take puts the seam exactly where the audience is looking. So no shot in this film is built from two 5 second clips. A beat either fits in 5 seconds and goes to Dreamina, or it is generated once at 8 seconds on Flow.
-
-These beats must be 8 seconds, because the action has to complete in one frame:
-
-| Beat | Seconds | Why 5 is not enough |
+| Shot | Beat | Generations |
 |---|---|---|
-| S001-SH09 | 5.9 | A line and a walk in one frame. The walk is the point: Ada going round the counter the other way is the 180 degree rule made visible. |
-| S001-SH10 | 7.5 | The carton catches, Sera does not warn her, the hand presses the side, Ada frees it. Four events, and the register needs the attempt as written. |
-| S007-SH05 | 7.0 | Three stitches touched in order, then the other hand. The order is the meaning; cutting inside it turns a recognition into a montage. |
-| S014-SH14 | 6.3 | The receipt unfolded with deliberate patience. Patience is duration. |
-| S016-SH05 | 6.8 | A line that turns the scene, in a doorway, with a screw in a dish in frame. |
-| S021-SH05 | 7.9 | A hand finding a tin by touch in a dark corner. The searching is the action. |
-| S032-SH03 | 8.0 | The tape lifted and the cards seen in a soft slope. Two states and the move between them. |
-| S037-SH07 | 6.3 | Ada's admission, with both hands flat on the table. The hands land at the end of the line. |
-| S042-SH13 | 6.6 | The repair tested with the case off the floor. The weight arriving is the proof. |
-| S045-SH14 | 7.5 | What should I tell people. The pause before it is half the line. |
-| S045-SH15 | 7.7 | That you saw me go. The film's last line before the boat. |
-| S049-SH12 | 7.5 | The second letter, read as she writes it. |
+| S042-SH13 | The repair tested with the case off the floor, her other hand palm up below it. | 2 |
+| S044-SH16 | She walks with Ada, not ahead of her, toward the open end of the landing. | 2 |
+| S045-SH05 | The letter and the ticket separated. Orin punches the ticket once. | 1 |
 
-These fit in 5 seconds and go to Dreamina, which keeps Flow's credits for the beats above:
+5 of 5 generations. Stills this session: S042-SH09, S044-SH02, S044-SH06, S044-SH11, S044-SH15, S045-SH01.
 
-S001-SH03, S007-SH13, S014-SH11, S035-SH20, S042-SH03, S044-SH16, S045-SH17, S049-SH10. Eight beats, 18 generations.
+Register: S042-SH13 opens its row: the repair tested with the case off the floor. The weight arriving into a hand that is not holding it is the action; if it does not arrive, the register records it and the beat is re-attempted rather than described.
 
-**Flow is always generated at 8 seconds.** A 4 second and an 8 second generation cost the same 10 credits, so generating 8 seconds and trimming in the edit is free coverage, and it protects the shot if the action lands late. The one exception is a shot whose extra seconds invite invented action: if the model fills the back half with business nobody asked for, generate 6 or 4 to starve it. That is a per-shot decision made after the first take, not a rule for the schedule.
+### Evening 15
 
-**One generation, two shots.** In a locked-off setup with a single continuous action, one 8 second take can yield two adjacent shots by trimming, which is real capacity at a fixed ceiling. It is allowed only when the two shots are the same setup, the same light and the same continuous action, and never across a dialogue exchange, where the change of speaker is the cut.
+The back store, day 3, afternoon, then the pier, day 3, dusk. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
 
-## 7. What the 480p clips are for
+| Shot | Beat | Generations |
+|---|---|---|
+| S042-SH13 | The repair tested with the case off the floor, her other hand palm up below it. | 2 |
+| S045-SH05 | The letter and the ticket separated. Orin punches the ticket once. | 2 |
+| S045-SH14 | ADA: What should I tell people? | 1 |
 
-One free 5 second 480p clip a day. It is not master footage and it never appears in the film.
+5 of 5 generations. Stills this session: S042-SH11, S045-SH08.
 
-- **It is the test bench.** Every risky beat is attempted once at 480p before a Flow credit is spent on it. Blocking, wardrobe, room, lens and whether the action happens at all are answered for free, which matters when Flow is at 100 per cent.
-- **It is the failure register's first look.** The register's existing entry was made on this model at 864x496. Beats that involve small cause and effect, a stop, two hands on one object or a water level get their first look here.
-- **It is the animatic.** The 480p takes are cut into the timeline at the right duration, so the edit's timing exists before the 720p versions arrive.
-- **It is a motion reference** for a reference-to-video attempt on Flow, where the pose progression is the thing being copied.
+Register: The film's last exchange starts here and finishes next evening. Three generations each, and the review sits between them.
 
-Why it cannot be in the film: 864x496 upscaled to 1080p is a factor of 2.2, and on a locked-off frame with a slow push that softness is the first thing anyone sees. If a shot only exists at 480p, the shot is a still.
+### Evening 16
+
+The pier, day 3, dusk. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK.
+
+| Shot | Beat | Generations |
+|---|---|---|
+| S045-SH14 | ADA: What should I tell people? | 2 |
+| S045-SH15 | SERA: That you saw me go. | 3 |
+
+5 of 5 generations. Stills this session: S045-SH16.
+
+### Evening 17
+
+The pier, day 3, dusk, then the ferry cabin, day 3, dusk, then the press door, day 3, night. Wardrobe: WARD-SERA-NACRE, WARD-ADA-COUNTER, WARD-ORIN-DECK, WARD-TESS-PRESS.
+
+| Shot | Beat | Generations |
+|---|---|---|
+| S045-SH17 | Ada lets go. Sera crosses the first join and keeps going. | 2 |
+| S046-SH06 | Below the window the case has settled. The long red stitch is one line. | 2 |
+| S047-SH02 | The little knocker first, then the flat one below it. | 1 |
+
+5 of 5 generations. Stills this session: S046-SH01, S046-SH02, S046-SH07, S047-SH01.
+
+### Evening 18
+
+The press door, day 3, night. Wardrobe: WARD-SERA-NACRE, WARD-TESS-PRESS.
+
+| Shot | Beat | Generations |
+|---|---|---|
+| S047-SH02 | The little knocker first, then the flat one below it. | 1 |
+| S047-SH04 | The blue door opens. Tess, braid tucked back, apron, cuffs clear of the wrists. | 2 |
+| S047-SH05 | TESS: Your name? SERA: Sera Venn. | 2 |
+
+5 of 5 generations. Stills this session: S047-SH06.
+
+### Evening 19
+
+The room above the press, weeks later, evening. Wardrobe: WARD-SERA-PRESS.
+
+| Shot | Beat | Generations |
+|---|---|---|
+| S049-SH10 | She begins the letter to Mae. | 2 |
+| S049-SH12 | The second letter: I GOT THERE. THEY OPEN THE PRESS BEFORE IT GETS LIGHT. | 3 |
+
+5 of 5 generations. Stills this session: S049-SH01, S049-SH02, S049-SH05, S049-SH13.
+
+Register: S049-SH12 opens its row: the second letter, read as she writes it.
+
+### Evening 20
+
+The post slot, weeks later, evening. Wardrobe: WARD-SERA-NACRE.
+
+| Shot | Beat | Generations |
+|---|---|---|
+| S050-SH03 | The two letters tapped level, the slot opened, both set back. | 2 |
+
+2 of 5 generations. Stills this session: S050-SH01, S050-SH05, S050-SH07.
+
+### Evening 21, held in reserve
+
+Five generations, unallocated. They are for three things only, in this order: the fourth and fifth takes of a beat that is close but not right, the treatment shots for a beat the register records as failed, and a re-attempt on a beat whose first evening was lost to the lockout window. If nothing needs them, they are not spent, and the shoot is a day shorter.
+
+### What the shoot totals
+
+| | Flow video | Flow images | Seedance 480p |
+|---|---|---|---|
+| Used | 97 | 61 | 20 |
+| Available | 105 (21 evenings) | 400 a day | 20 |
+| Held | 8 | not rationed | 0 |
+
+Every evening spends its 5 generations except evening 20, which spends 2 and leaves 3. The eight held generations are the reserve evening plus those three. Across the 35 moving beats the budget is 4 at four generations, 19 at three and 12 at two, weighted to the beats the register flags as risky rather than spread evenly.
+
+## 6. Eight seconds, six, or four
+
+Every moving shot is generated at 8 seconds, because Flow charges 10 credits for 4, 6 or 8 alike. Generating 8 and trimming in the edit is free coverage, and it protects the shot when the action lands late.
+
+The shorter lengths are not cheaper, so they exist for one purpose only: to remove room for what nobody asked for. Two cases, both decided after the first take rather than in advance:
+
+- **A hand that finishes its work early.** If the model fills the back half with invented business, generate 6 next time, or 4. The beats most at risk are S001-SH03, S014-SH11, S042-SH03 and S050-SH03, where the action completes in three or four seconds of a seven second shot.
+- **A frame that drifts after the fifth second.** If a take starts moving the camera or the hands once the action is over, a 6 second generation cuts the drift off at source rather than in the edit.
+
+**No shot is built from two generations.** A locked-off frame cannot hide a join, and the production plan already found that stitching inside one take puts the seam exactly where the audience is looking. Every moving beat is one generation, trimmed.
+
+**One generation, two shots.** In a locked-off setup with one continuous action, a single 8 second take can yield two adjacent shots by trimming. It is allowed only when both shots share the setup, the light and the action, and never across a dialogue exchange, where the change of speaker is the cut. Where it happens it returns a generation to the reserve.
+
+**The free 480p test.** One Seedance2AI clip an evening, private and never in the film. It answers one question before a Flow credit is spent: does the action happen at all. It is a different model at a different resolution, so it predicts the action and not the look, and nothing from it reaches the cut.
+
+## 7. The stills, and why they are free
+
+All 61 stills come from Flow images, at no credit cost: up to 400 a day on Nano Banana 2.1 and 2 Lite, up to 20 a day on Nano Banana 3, and up to 200 upscales to 2K. The whole set is one evening's allowance, which changes the pipeline in a way worth using.
+
+**Every moving shot starts as a plate.** Thirty-five plates, one per moving beat, also free. The plate is generated first, reviewed, and then animated with frames-to-video, so composition, wardrobe, light and prop state are settled before a credit is spent, and the plate and the footage cannot disagree. That is 96 images before any retakes, against a 400 a day allowance.
+
+**The plate is also the fallback.** If a beat's generations all fail, the plate becomes the shot as a held frame with a push, and the beat survives in the film. No moving beat can be lost outright; it can only become quieter. That is the insurance policy the free stills buy, and it is why the stills are worth generating carefully rather than quickly.
+
+**Push stills are upscaled to 2K.** A 1080p push from a 1.5K image softens as it moves; a 2K plate holds. The 200 upscales a day cover every pushed still several times over.
 
 ## 8. How the failure register runs inside this order
 
-The order is built so the register can be kept honestly, not after the fact.
-
 **The daily loop.** Each moving shot in an evening is one beat attempt. Before the evening closes, its row is written: the shot ID, the beat exactly as the screenplay has it, the model and setting, what actually came back described as footage, the result, and the treatment if there is one. One row per beat, not per attempt.
 
-**Attempt, then review, then retake.** A beat gets its first generation and is looked at before its second. Where this schedule splits a beat's takes across two evenings (S001-SH10, S007-SH05, S007-SH13, S014-SH11, S014-SH14, S035-SH20, S037-SH07, S037-SH10, S042-SH13, S045-SH15), the split is the review.
+**Attempt, then review, then retake.** The 4 generation beats are split across two evenings on purpose (S001-SH10, S007-SH13, S032-SH03, S042-SH13), so the first two takes are looked at before the second two are spent. Several three generation beats are split the same way. The split is the review.
 
-**S001-SH10, the carton on the nail.** The register already holds this beat as failed, on Seedance 2.0 Mini at 5 seconds and 480p. The rule is one honest attempt as written on the best tool available, so it is attempted again on Flow at 8 seconds and 720p with both reference stills, in evening 1, with a fourth generation held for a retake in evening 2. If it fails again the register's treatment is already designed and its three shots are scheduled: a static close on the carton corner with the nail head (a still), the carton stopping dead, and the carton coming free with Sera's hand already on it. Two generations are held for those two moving shots, and they come out of the Dreamina slack rather than out of another beat.
+**S001-SH10, the carton on the nail.** The register holds this beat as failed, on Seedance 2.0 Mini at 5 seconds and 480p. It gets its honest attempt again on Flow at 8 seconds and 720p, from a plate, in evenings 2 and 3. If it fails again the register's treatment is already designed and scheduled: a static close on the carton corner with the nail head (a still), the carton stopping dead, and the carton coming free with Sera's hand already on it. Those two moving shots are paid for out of the eight held generations.
 
-**Beats flagged for the register before they are shot.** These are the ones most likely to fail, and each is tested at 480p first:
+**Beats flagged for the register before they are shot:**
 
 | Beat | What is at risk |
 |---|---|
@@ -523,42 +556,68 @@ The order is built so the register can be kept honestly, not after the fact.
 
 ## 9. Continuity inside the order
 
-- **One room at one light per session, where the arithmetic allows it.** Where an evening straddles, it straddles neighbours in the story, and each prompt carries its own location and light text.
-- **Wardrobe blocks.** Sera wears WARD-SERA-NACRE from evening 1 to evening 13, jacket on, and WARD-SERA-PRESS in evening 14 only. Ada's cardigan is the same garment for every scene she is in. Nothing gets cleaner as the film goes on.
-- **The tide is written into every exterior prompt by story day.** Day 1 low, day 2 higher, day 3 highest at dusk. The pier appears in evenings 4 and 5 at day 1 level and in evenings 10 to 13 at day 3 dusk level, in different sessions, and a mismatch between them is a QC fail rather than a variation.
-- **The room empties in its fixed order.** Cartons, then the rack, then the claim shelf, then the last carton, then the bell. The counter room appears in evenings 1, 2, 5, 6 and 8, and each prompt carries the prop state at that scene number, not at an earlier one.
+- **One room at one light per session, where the arithmetic allows it.** Where an evening straddles, it straddles neighbours in the story, and every prompt carries its own location and light text.
+- **Wardrobe blocks.** Sera wears WARD-SERA-NACRE, jacket on, from evening 1 to evening 18 and again in evening 20. Evening 19 is the one change: charcoal crewneck, work apron hung on a nail and not worn, per S049 of the screenplay. Ada's cardigan is the same garment in every scene she is in. Nothing gets cleaner as the film goes on.
+- **Two wardrobe codes in the package disagree with the screenplay, and the screenplay wins.** The breakdown gives S047 the WARD-SERA-PRESS code, but Sera has just come off the boat in the jacket she wore all day, and the bible itself lists that code for S048 to S050 only. The bible's table also puts S050 in WARD-SERA-PRESS, but S050 of the screenplay has her at the slot in her slate jacket. This schedule shoots S047 and S050 in WARD-SERA-NACRE and S049 in the crewneck. Both documents need the correction.
+- **The tide is written into every exterior prompt by story day.** Day 1 low, day 2 higher, day 3 highest at dusk. The pier appears in evenings 5 and 6 at day 1 level and in evenings 14 to 17 at day 3 dusk level, in different sessions. A mismatch between them is a QC fail, not a variation.
+- **The room empties in its fixed order.** Cartons, then the rack, then the claim shelf, then the last carton, then the bell. The counter room appears in evenings 1 to 4, 7 to 9 and 11 to 12, and each prompt carries the prop state at that scene number, not at an earlier one.
 - **The two tins never swap.** The wrong tin has a seam across the base and no dent; Ila's has the shallow dent under the hinge. They are never in the same frame.
-- **Weeks later is a different session from the night before.** Evening 14 is separated from evening 13 on purpose. If S049 were generated in the same session as S047 the room would look the same night, which is the one thing that scene cannot be.
+- **Weeks later is its own session.** Evening 19 follows the press door by a day, and evening 20 is the post slot. S049 is not generated in the same session as S047, because the room would then look the same night, which is the one thing that scene cannot be.
 - **Faces come from the reference stills.** All seven named characters in the cut have four stills in the character bible. No unnamed part appears, so no new identity has to be locked for this shoot.
 
 ## 10. What cannot be shot on this capacity
 
-- **The feature as written.** 24 to 36 fortnights, as section 2 says. This schedule does not pretend otherwise.
+- **The feature as written.** 420 to 630 days of generation at 5 a day. This schedule does not pretend otherwise.
 - **Any take longer than 8 seconds.** S007's recognition wants twelve to fifteen; it is carried as two shots. If a longer generation becomes available, that scene is the first thing to re-shoot.
-- **1080p acquisition.** Flow and Dreamina both deliver 720p. Every moving shot in the film arrives at 720p and has to be upscaled for a 1080p master, while the stills are generated at 1.5K to 2K and hold their detail. The finish needs a light grain pass so the two do not sit apart.
+- **1080p acquisition.** Flow delivers 720p video. Every moving shot arrives at 720p and is upscaled for a 1080p master, while the stills are 2K and hold their detail. The finish needs a light grain pass so the two do not sit apart.
 - **Two hands at small scale in one frame.** Proven in the pilot. Beats built on that get a treatment, not another take.
 - **A held frame longer than 8 seconds.** Both endings need a plate held past the length of a generation, so both are generated short and extended in the edit with a still or a push.
 - **A tide that tracks itself.** No prompt carries a water level. It is a written value per story day, applied by hand.
 
 ## 11. Slack, and what comes out first
 
-Flow is at 70 of 70 and cannot absorb a lost evening. Dreamina has 10 clips spare, and the 14 480p tests cost nothing. If an evening is lost, the cut order is:
+Eight generations are held. That is one bad evening plus a treatment, not a comfortable margin, so the order of sacrifice is fixed in advance.
 
-1. **S046-SH06 becomes a still.** The case settled under the cabin window, the stitch as one line. It is a hold, and a hold survives as a still with the engine note under it. Saves 2 Flow generations.
-2. **S047-SH02 becomes a still.** The two knockers on the blue door. The sound of the knock carries the action. Saves 2 Flow generations.
-3. **S044-SH16 becomes a still.** The two of them walking to the open end of the landing, held wide. Saves 2 Dreamina generations, so it is the last resort of the three.
+If an evening is lost, the first move is to spend the reserve evening on it and let the shoot run 22 evenings. If that is not acceptable, these become stills in this order:
 
-Each of those is a real loss, in that order, and none of them changes a story event. If two evenings are lost, the honest answer is a fifteen or sixteen day shoot rather than a thinner film: two more evenings is 10 more Flow generations, which is four beats of slack.
+1. **S046-SH06.** The case settled under the cabin window, the stitch as one line. It is a hold, and a hold survives as a still with the engine note under it. Saves 2 generations.
+2. **S047-SH02.** The two knockers on the blue door. The sound of the knock carries the action. Saves 2 generations.
+3. **S044-SH16.** The two of them walking to the open end of the landing, held wide. Saves 2 generations.
 
-## 12. What only he can decide
+If the fortnight is the hard constraint, the full list of eight, and what each costs the film:
 
-1. **The cut.** Seventeen scenes, 96 shots, 9:55.4. If he wants a scene that is not here, something goes out. What cannot move is the number of moving shots, 35.
-2. **The delivery format.** 1080p with the moving footage upscaled, which matches the brief and mixes sharpness, or 720p natively, which is consistent and lower than the brief asks for. The recommendation is 1080p with a grain pass, and it is his call.
-3. **The eleven held lines.** If dialogue over a still reads wrong to him, each of those becomes a moving shot and the cut loses about seven shots elsewhere to pay for it.
-4. **Whether the press is heard and never seen.** Tess at the press door is the only arrival on screen; Bracken Quay Press itself is carried by sound through the floor. If he wants the press floor, it is S048 and it costs a scene out of act 2.
-5. **The first evening's window.** Flow refreshes at 20:20 his time. The schedule assumes generation happens in the evening and review the next morning. If he would rather generate in the morning, the whole table shifts by half a day and nothing else changes.
+| Beat | Becomes | What the audience loses |
+|---|---|---|
+| S001-SH03 | A still of the strip and the blade | The first thing we see Sera do is make something. A still keeps the strip, not the making. |
+| S014-SH11 | A still of the open case | The opening. The contents still read, the act does not. |
+| S042-SH03 | A still of the hand in the sleeve | The choice to leave the receipt where it is. It becomes a state rather than a decision. |
+| S046-SH06 | A still of the case and the stitch | A hold either way. The cheapest of the eight. |
+| S047-SH02 | A still of the two knockers | Almost nothing. The knock is a sound. |
+| S047-SH04 | A still of the open door and Tess | The door opening is the only arrival in the film. |
+| S044-SH16 | A still of the two of them on the landing | The last time they walk together. |
+| S049-SH10 | A still of the letter begun | Very little. S049-SH12 reads the letter aloud in effect. |
 
-## 13. Keeping the tracker honest
+None of those changes a story event, a line, a prop state or the ending. All eight together would make the film quieter in the places the treatment describes as its method.
 
-`production_tracker.csv` has a `model_assigned` column that is empty for all 1,051 shots, because the breakdown would not invent which account each shot goes to. This document fills it for the 96 shots in the short: Flow 8s, Dreamina 5s, or still. When a shot is generated, its `status` moves and its register row is written. The schedule is the order; the tracker is the state; the register is what the tools actually did.
+## 12. Delivery: format, credit line, disclosure
+
+**Format.** The recommendation is a 1080p master: the 720p footage upscaled and graded with a light grain pass, the stills at 2K so the pushes hold. The alternative is a native 720p master, which is consistent and lower than the brief asks for. Either way the moving footage is 720p and the film should be graded with that in mind rather than fought against.
+
+**The credit line.** One line on the end card: `Imagery generated with AI.` It satisfies the condition every cleared source attaches, which is not to claim the work is wholly human-made. The film has no score, so the line sits over the last black in silence, which costs nothing and is the honest place for it.
+
+**The upload disclosure.** YouTube asks for its altered or synthetic content disclosure at upload, and it has to be ticked for this film. It is a checkbox on the upload form, not something in the video. Any other platform it goes to gets the same question answered the same way.
+
+**No music.** The film has none by design, so there is no licence to clear and nothing to credit. Sound is cloth, wood, paper, metal and water, all recorded or built in the edit.
+
+## 13. What only he can decide
+
+1. **The evening count.** A, 21 evenings with the film intact, is the recommendation. C, 14 evenings with eight beats as stills, is available and the document converts in one edit. His calendar, his call.
+2. **The cut.** Seventeen scenes, 96 shots, 9:55. If he wants a scene that is not here, something goes out. What cannot move is the number of moving shots, 35.
+3. **The delivery format.** 1080p with the footage upscaled, or 720p native. The recommendation is 1080p with a grain pass.
+4. **The eleven held lines.** If dialogue over a still reads wrong to him, each becomes a moving shot and the cut loses about seven shots elsewhere to pay for it.
+5. **Whether the press is heard and never seen.** Tess at the press door is the only arrival on screen; Bracken Quay Press itself is carried by sound through the floor of the room above it. If he wants the press floor it is S048, and it costs a scene out of act 2.
+
+## 14. Keeping the tracker honest
+
+`production_tracker.csv` has a `model_assigned` column that is empty for all 1,051 shots, because the breakdown would not invent which account each shot goes to. This document fills it for the 96 shots in the short: Flow 8s for moving, Flow image for stills. When a shot is generated, its `status` moves and its register row is written. The schedule is the order, the tracker is the state, the register is what the tools actually did.
 
